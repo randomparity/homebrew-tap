@@ -4,6 +4,13 @@ class Bzr < Formula
   license "MIT"
   version "0.11.0"
 
+  bottle do
+    root_url "https://github.com/randomparity/bzr/releases/download/v0.11.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "15b76c41158cb6d242fa9a296ada138240294bbd75ef14e103c4d0ab59a5cd43"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "cf54cc7d30772289c63b524e48bd8433eeed08ddf7428df38067b4f65d99c30b"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "bcad7799e49cd4d5886f4fd7181f0cf81f2dd65043e8c664234f551bb5723763"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/randomparity/bzr/releases/download/v0.11.0/bzr-v0.11.0-aarch64-apple-darwin.tar.gz"
